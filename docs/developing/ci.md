@@ -24,7 +24,7 @@ microphone permissions or record live audio.
 | `docs` | Docs, contributor/security guidance, licenses or workflow changes | Typecheck, static build, Markdown links, built routes, Mermaid and ADR navigation |
 | `gate` | Always | Fails if a required job failed or was cancelled |
 
-All jobs run on standard GitHub-hosted `ubuntu-24.04` and `macos-15` runners,
+All jobs run on standard GitHub-hosted `ubuntu-latest` and `macos-latest` runners,
 which are free for this public repository. Only the Rust job needs macOS. Job
 timeouts and per-ref concurrency limit wasted work.
 

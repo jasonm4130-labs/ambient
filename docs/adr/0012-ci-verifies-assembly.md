@@ -80,5 +80,5 @@ every control reaches the bridge with the right payload.
 ## Amendments
 
 - 2026-12-05: CI no longer uses Blacksmith. All jobs run on GitHub-hosted
-  `ubuntu-24.04` and `macos-15` runners, free for this public repository. The
+  `ubuntu-latest` and `macos-latest` runners, free for this public repository. The
   runner names and prices above are historical.
