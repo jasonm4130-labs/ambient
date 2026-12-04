@@ -71,8 +71,8 @@ Explain the problem, the resulting behavior and the checks you ran. Include
 screenshots with synthetic data for UI changes. Distinguish automated checks
 from any live microphone or system-audio test; never record people to exercise CI.
 
-All required jobs must pass the `gate` check before a merge commit. Fork PRs use
-standard GitHub-hosted runners; maintainer branches use Blacksmith. Outside
+All required jobs must pass the `gate` check before a merge commit. Jobs run on
+standard GitHub-hosted runners. Outside
 contributor runs require the repository's configured approval policy. See
 [CI](docs/developing/ci.md) and [branching](docs/developing/branching.md).
 

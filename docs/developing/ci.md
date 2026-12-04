@@ -24,12 +24,11 @@ microphone permissions or record live audio.
 | `docs` | Docs, contributor/security guidance, licenses or workflow changes | Typecheck, static build, Markdown links, built routes, Mermaid and ADR navigation |
 | `gate` | Always | Fails if a required job failed or was cancelled |
 
-Maintainer branches use Blacksmith's Linux and Apple Silicon runners. Fork PRs
-select standard GitHub-hosted `ubuntu-24.04` and `macos-15` runners. Only the Rust
-job needs macOS. Job timeouts and per-ref concurrency limit wasted work.
+All jobs run on standard GitHub-hosted `ubuntu-latest` and `macos-latest` runners,
+which are free for this public repository. Only the Rust job needs macOS. Job
+timeouts and per-ref concurrency limit wasted work.
 
-The fork runner selection avoids ordinary fork builds consuming Blacksmith
-capacity. It is not an authorization boundary: a contributor can propose a
+Runner selection is not an authorization boundary: a contributor can propose a
 workflow change. Maintainers must review outside-contributor workflow runs and
 configure runner access at the organization level before opening contributions.
 See GitHub's [runner reference](https://docs.github.com/en/actions/reference/runners/github-hosted-runners).
