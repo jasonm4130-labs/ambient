@@ -76,3 +76,9 @@ Neither is in the workflow: `uicheck` needs a window server and `iconcheck`
 needs the built bundle inspected by hand. A person must run
 `cargo run --release --bin uicheck -- out.png` after changing `ui/`, and check
 every control reaches the bridge with the right payload.
+
+## Amendments
+
+- 2026-12-05: CI no longer uses Blacksmith. All jobs run on GitHub-hosted
+  `ubuntu-24.04` and `macos-15` runners, free for this public repository. The
+  runner names and prices above are historical.
