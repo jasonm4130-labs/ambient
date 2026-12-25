@@ -9,5 +9,5 @@ minimumReleaseAgeExclude:
 overrides:
   # nimbus-docs 0.11 pins @shikijs 4.4.3 while astro 7.4.7+ brings 4.6; one copy
   # keeps the ShikiTransformer types the same. Drop once nimbus-docs is upgraded.
-  '@shikijs/types': 4.6.0
-  '@shikijs/transformers': 4.6.0
+  '@shikijs/types': 4.6.1
+  '@shikijs/transformers': 4.6.1
